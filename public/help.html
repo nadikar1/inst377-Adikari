@@ -1,0 +1,73 @@
+<html>
+
+<head>
+    <title>NourishMe - Help</title>
+    <link rel="stylesheet" href="cute.css">
+</head>
+
+<body>
+    <header class="bar">
+        <h1>NourishMe</h1>
+        <p>How to use the website</p>
+    </header>
+    
+    <nav id="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="help.html">Help</a></li>
+        </ul>
+    </nav>
+    
+    <div class="box">
+        <h2>Step-by-Step Guide</h2>
+        <ul>
+            <li><b>Step 1: Set up your profile.</b> Go to the Profile page and enter your age, sex, height, weight and
+            activity level. Click Save Profile. Your daily calorie target will appear.</li>
+            <li><b>Step 2: Search for a food.</b> On the Home page, type what you ate into the Quick Food Search box, like
+            1 cup rice, and click Search.</li>
+            <li><b>Step 3: View the nutrition information.</b> The results table shows the calories, serving size, protein,
+            carbs and fat.</li>
+            <li><b>Step 4: Add it to your meal log.</b> Click Log it on the row you want. It is added to Today's Meal Log
+            and your calorie tracker updates.</li>
+            <li><b>Step 5: Check your calorie goal.</b> The Daily Calorie Target box shows how many calories you have eaten
+            and how many are remaining.</li>
+            <li><b>Step 6: Weigh in each week.</b> On the Profile page, add your weight in the Weekly Weigh-In form to see
+            your progress chart.</li>
+        </ul>
+    </div>
+    
+    <div class="box">
+        <h2>How the Data Sources Are Used</h2>
+        <p>The CalorieNinjas API powers the Quick Food Search on the Home page. The Edamam API powers the
+         Analyze a Full Meal form on the Home page, where you enter multiple ingredients and get the totals for the
+         whole meal. The Profile, About and Help pages do not call these APIs.</p>
+    </div>
+    
+    <div class="box">
+        <h2>Q&A</h2>
+        
+        <h3>What is BMR?</h3>
+        <p>Your Basal Metabolic Rate is the number of calories your body burns at rest.</p>
+        
+        <h3>What is TDEE?</h3>
+        <p>Your Total Daily Energy Expenditure is your BMR plus the calories you burn through activity.</p>
+        
+        <h3>How is my daily calorie target calculated?</h3>
+        <p>We take your TDEE and subtract 500 calories. This creates a deficit of about 1 lb of weight loss per week.</p>
+        
+        <h3>Why does my food search return nothing?</h3>
+        <p>Try adding a quantity, like 1 cup rice or 2 eggs, and check your spelling.</p>
+        
+        <h3>How do I analyze a meal with many ingredients?</h3>
+        <p>Use the Analyze a Full Meal form on the Home page. Type one ingredient in each box with a quantity, like 4 oz
+         grilled chicken.</p>
+         
+         <h3>What is the second line on my progress chart?</h3>
+         <p>It is the predicted weight if you lose 1 lb at every weekly weigh-in, starting from your first weigh-in. The
+         other line is your actual weight.</p>
+    </div>
+</body>
+
+</html>

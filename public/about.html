@@ -1,0 +1,88 @@
+<html>
+
+<head>
+   <title>NourishMe - About</title>
+   <link rel="stylesheet" href="cute.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+   <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js" defer></script>
+   <script src="about.js" defer></script>
+</head>
+
+<body>
+    <header class="bar">
+        <h1>NourishMe</h1>
+        <p>About this website</p>
+    </header>
+    
+    <nav id="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="help.html">Help</a></li>
+        </ul>
+    </nav>
+    
+    <div class="box">
+        <h2>What is NourishMe?</h2>
+        <p>Many people have a hard time with weight loss because it is easy to forget the role a calorie deficit plays.
+         It is hard to keep track of daily calories and to work out how many calories you need, and many existing apps
+         are too confusing for beginners. NourishMe is a website that helps you calculate your daily calorie
+         needs, find nutrition information, log what you eat, and see your progress over time.</p>
+    </div>
+    
+    <div class="box">
+        <h2>What is a Calorie Deficit?</h2>
+        <p>Your body burns energy every day. This is called your <b>Total Daily Energy Expenditure (TDEE)</b>. It is made
+         of your <b>Basal Metabolic Rate (BMR)</b>, which is the energy your body uses at rest, plus the energy you use
+         through activity.</p>
+         <p>When you eat fewer calories than your TDEE, you are in a <b>calorie deficit</b> and you lose weight.
+         When you eat about the same as your TDEE, your weight stays the same, which is how you maintain your
+         loss. A deficit of about 500 calories per day is about 1 lb of weight loss per week, and that is the target
+         NourishMe uses.</p>
+    </div>
+    
+    <div class="box">
+        <h2>How NourishMe Works</h2>
+        <p>The diagram below shows how your information moves through the website.</p>
+        <div id="flow-diagram">
+            <div class="flow-box"><b>You</b><br>Type a food or save your profile</div>
+            <div class="flow-arrow">-></div>
+            <div class="flow-box"><b>Browser</b><br>HTML, CSS and JavaScript</div>
+            <div class="flow-arrow">-></div>
+            <div class="flow-box"><b>Node.js Server</b><br>Keeps our API keys hidden</div>
+            <div class="flow-arrow">-></div>
+            <div class="flow-box">
+                <b>CalorieNinjas</b><br>Single foods
+                <hr>
+                <b>Edamam</b><br>Full meals
+                <hr>
+                <b>Supabase</b><br>Saved data
+            </div>
+        </div>
+    </div>
+    
+    <div class="box">
+        <h2>Where does the Nutrition Data Comes From?</h2>
+        <p>CalorieNinjas reads the text from the quick search bar and returns the calories and nutrition for each food. 
+        Edamam analyzes full meals and recipes and returns totals, macronutrient breakdowns and diet labels.</p>
+    </div>
+    
+    <div class="box">
+        <h2>Tips</h2>
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">Drink a glass of water before each meal.</div>
+                <div class="swiper-slide">Chew Chew Chew. It takes a while for your body to feel full.</div>
+                <div class="swiper-slide">Add protein to your meals to stay full longer.</div>
+                <div class="swiper-slide">Eat your fiber.</div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+    </div>
+
+</body>
+
+</html>

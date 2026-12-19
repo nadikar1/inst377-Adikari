@@ -1,0 +1,94 @@
+<html>
+
+<head>
+    <title>NourishMe - Home</title>
+    <link rel="stylesheet" href="cute.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.13/dayjs.min.js" defer></script>
+    <script src="calc.js" defer></script>
+    <script src="home.js" defer></script>
+</head>
+
+<body>
+    <header class="bar">
+        <h1>NourishMe</h1>
+        <p>Easy calorie tracking for weight loss</p>
+    </header>
+    
+    <nav id="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="help.html">Help</a></li>
+        </ul>
+    </nav>
+    
+    <div id="calorie-box">
+        <h2>Daily Calorie Target</h2>
+        <p id="calorieTarget">--</p>
+        <p id="profileMessage">Loading your profile...</p>
+        <p>Eaten today: <b id="caloriesEaten">0</b> cal</p>
+        <p>Remaining: <b id="caloriesRemaining">--</b> cal</p>
+    </div>
+    
+    <div id="macro-box">
+        <h2>Macros Today</h2>
+        <div id="macroChartDiv">
+            <canvas id="macroChart"></canvas>
+        </div>
+        <p id="macroMessage">Log a meal to see your macros.</p>
+    </div>
+    
+    <div class="box">
+        <h2>Quick Food Search</h2>
+        <p>Type what you ate, like 1 cup rice or 2 eggs.</p>
+        <form onsubmit="searchFood(); return false;">
+            <input type="text" id="foodQuery" required>
+            <button class="button-1" type="submit">Search</button>
+        </form>
+        <p class="error" id="searchError"></p>
+        <table class="data-table" id="searchResults"></table>
+        <br>
+    </div>
+    
+    <div class="box">
+        <h2>Analyze a Full Meal</h2>
+        <p>Type one ingredient in each box with a quantity, like 4 oz chicken.</p>
+        <form onsubmit="analyzeMeal(); return false;">
+            <label for="mealTitle">Meal name:</label>
+            <input type="text" id="mealTitle" required>
+            <br>
+            <label for="ingredient1">Ingredient 1:</label>
+            <input type="text" id="ingredient1" required>
+            <br>
+            <label for="ingredient2">Ingredient 2:</label>
+            <input type="text" id="ingredient2">
+            <br>
+            <label for="ingredient3">Ingredient 3:</label>
+            <input type="text" id="ingredient3">
+            <br>
+            <label for="ingredient4">Ingredient 4:</label>
+            <input type="text" id="ingredient4">
+            <br>
+            <label for="ingredient5">Ingredient 5:</label>
+            <input type="text" id="ingredient5">
+            <br>
+            <br>
+            <button class="button-1" type="submit">Analyze Meal</button>
+        </form>
+        <p class="error" id="recipeError"></p>
+        <table class="data-table" id="recipeResults"></table>
+        <p id="dietLabels"></p>
+        <p id="healthLabels"></p>
+    </div>
+    
+    <div class="box">
+        <h2>Today's Meal Log</h2>
+        <table class="data-table" id="mealLogTable"></table>
+        <p class="message" id="mealLogMessage">Loading meals...</p>
+    </div>
+
+</body>
+
+</html>
